@@ -1,2 +1,6 @@
 function Add(a, b) { return a + b; }
 factorial(5);
+Add(2,3)
+Divide(10,2)
+Multiply(4,5)
+
